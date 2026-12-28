@@ -6,7 +6,6 @@ import json
 import os
 import random
 import time
-import yt_dlp
 from collections import deque, defaultdict
 from datetime import datetime, timezone, timedelta
 from collections import defaultdict
