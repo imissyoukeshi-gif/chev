@@ -1,4 +1,4 @@
 discord.py
 python-dotenv
-import yt_dlp
-import asyncio
+importyt_dlp
+importasyncio
