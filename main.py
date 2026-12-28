@@ -56,7 +56,7 @@ bot = commands.Bot(
 async def on_ready():
     print(f'Logged in as {bot.user}')
     print('rin_cute')
-    await bot.change_presence(status=discord.Status.dnd, activity=discord.CustomActivity(name="wait Rin, u da real goat | .gg/Noir"))
+    await bot.change_presence(status=discord.Status.dnd, activity=discord.CustomActivity(name="wait Rin, u da real goat "))
 
 # #dm_all Hello everyone!
 @bot.command()
