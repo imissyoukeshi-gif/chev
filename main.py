@@ -10,26 +10,11 @@ from collections import deque, defaultdict
 from datetime import datetime, timezone, timedelta
 from collections import defaultdict
 from discord.ext import commands
-from flask import Flask
 from threading import Thread
 from discord.ext.commands import Bot
 import logging
 
-logging.basicConfig(level=logging.INFO)
-app = Flask('')
 
-@app.route('/')
-def home():
-    return "Rin is alive!"
-
-def run():
-    app.run(host='0.0.0.0', port=int(os.environ.get("PORT", 8080)))
-
-def keep_alive():
-    t = Thread(target=run)
-    t.start()
-
-keep_alive()
 
 
 token = os.getenv("DISCORD_TOKEN")  # PALITAN MO NG TOKEN MO
